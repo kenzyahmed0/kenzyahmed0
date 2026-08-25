@@ -34,4 +34,4 @@ Conversational chatbot with memory using LLM APIs.
 
 ### 📫 Connect With Me
 
-[LinkedIn](www.linkedin.com/in/kenzy-ahmedd) • [GitHub]()
+[LinkedIn](www.linkedin.com/in/kenzy-ahmedd) • [GitHub](https://github.com/kenzyahmed0)

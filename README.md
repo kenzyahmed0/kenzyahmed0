@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Kenzy Ahmed 👋
 
-<!--
-**kenzyahmed0/kenzyahmed0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year Computer Science & AI Student  
+🤖 AI & Data Science Enthusiast  
+💻 Python | SQL | Machine Learning | Deep Learning
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 Currently working on AI & Data Science projects
+- 🌱 Currently learning Data Engineering & Generative AI
+- 💡 Interested in Machine Learning, NLP & Computer Vision
+- 📍 Alexandria, Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Languages**
+Python • SQL • C#
+
+**AI & Data Science**
+Pandas • NumPy • Scikit-learn • TensorFlow • OpenCV
+
+**Tools**
+Git • GitHub • VS Code • Power BI
+
+### 📌 Featured Projects
+
+🤖 **NLP Sentiment Analysis**  
+Analyzing Twitter and stock news to classify sentiment.
+
+🎨 **VisionCraft AI**  
+AI-powered image generation web application.
+
+💬 **Custom AI Chatbot**  
+Conversational chatbot with memory using LLM APIs.
+
+### 📫 Connect With Me
+
+[LinkedIn](www.linkedin.com/in/kenzy-ahmedd) • [GitHub]()

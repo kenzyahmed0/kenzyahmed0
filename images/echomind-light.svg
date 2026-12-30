@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="222" viewBox="0 0 840 222" role="img" aria-labelledby="title description">
+  <title id="title">EchoMind · Predictions for idling engines</title>
+  <desc id="description">Of 270 recorded test clips, the model identified 164 correctly, labeled 71 as jackhammers and assigned 35 to other classes. The three line widths represent the three counts.</desc>
+  <style>
+    text { fill: #1C101F; font-family: Arial, Helvetica, sans-serif; }
+    .label { font-size: 24px; letter-spacing: -0.4px; }
+    .value { fill: #571B67; font: 38px Georgia, 'Times New Roman', serif; }
+    .sweep { stroke-linecap: round; stroke-dasharray: 0.075 1.2; stroke-dashoffset: 0.08; opacity: 0; animation: drift 4.8s ease-in-out infinite; }
+    @media (max-width: 600px) {
+      .label { font-size: 27px; font-weight: 600; letter-spacing: -0.9px; }
+      .value { font-size: 42px; }
+      .channel { opacity: .93; }
+      .filaments { opacity: .06; }
+      .sweep { stroke-width: 3.6; }
+    }
+    @keyframes drift {
+      0%, 10% { stroke-dashoffset: 0.08; opacity: 0; }
+      24%, 52% { opacity: 1; }
+      66%, 100% { stroke-dashoffset: -1.04; opacity: 0; }
+    }
+  </style>
+  <rect width="840" height="222" fill="#FCF6F5"/>
+  <path stroke="#D9C6DA" d="M549 78H809 M549 144H809 M195 23h14m-7 -7v14 M195 199h14m-7 -7v14" fill="none"/>
+  <text x="30" y="67" class="label">Idling engine</text>
+  <text x="28" y="132" style="font:italic 66px Georgia,'Times New Roman',serif;fill:#571B67">270</text>
+  <text x="30" y="166" class="label">test clips</text>
+
+  <g fill="none" stroke="#571B67">
+    <defs><path id="correct" pathLength="1" d="M202 92.156 C328 92.156 388 45 520 45"/></defs>
+    <use class="channel" xlink:href="#correct" stroke-width="58.311" opacity=".14"/>
+    <g class="filaments" stroke-width="1.39">
+      <use xlink:href="#correct" y="-28.034"/>
+      <use xlink:href="#correct" y="-25.791"/>
+      <use xlink:href="#correct" y="-23.549"/>
+      <use xlink:href="#correct" y="-21.306"/>
+      <use xlink:href="#correct" y="-19.063"/>
+      <use xlink:href="#correct" y="-16.821"/>
+      <use xlink:href="#correct" y="-14.578"/>
+      <use xlink:href="#correct" y="-12.335"/>
+      <use xlink:href="#correct" y="-10.092"/>
+      <use xlink:href="#correct" y="-7.85"/>
+      <use xlink:href="#correct" y="-5.607"/>
+      <use xlink:href="#correct" y="-3.364"/>
+      <use xlink:href="#correct" y="-1.121"/>
+      <use xlink:href="#correct" y="1.121"/>
+      <use xlink:href="#correct" y="3.364"/>
+      <use xlink:href="#correct" y="5.607"/>
+      <use xlink:href="#correct" y="7.85"/>
+      <use xlink:href="#correct" y="10.092"/>
+      <use xlink:href="#correct" y="12.335"/>
+      <use xlink:href="#correct" y="14.578"/>
+      <use xlink:href="#correct" y="16.821"/>
+      <use xlink:href="#correct" y="19.063"/>
+      <use xlink:href="#correct" y="21.306"/>
+      <use xlink:href="#correct" y="23.549"/>
+      <use xlink:href="#correct" y="25.791"/>
+      <use xlink:href="#correct" y="28.034"/>
+    </g>
+    <path class="sweep" d="M202 92.156 C328 92.156 388 45 520 45" pathLength="1" stroke="#EED0FF" stroke-width="2.4" style="animation-delay:0s"/>
+  </g>
+  <g fill="none" stroke="#884895">
+    <defs><path id="jackhammer" pathLength="1" d="M202 133.933 C328 133.933 388 111 520 111"/></defs>
+    <use class="channel" xlink:href="#jackhammer" stroke-width="25.244" opacity=".14"/>
+    <g class="filaments" stroke-width="1.423">
+      <use xlink:href="#jackhammer" y="-11.475"/>
+      <use xlink:href="#jackhammer" y="-9.18"/>
+      <use xlink:href="#jackhammer" y="-6.885"/>
+      <use xlink:href="#jackhammer" y="-4.59"/>
+      <use xlink:href="#jackhammer" y="-2.295"/>
+      <use xlink:href="#jackhammer" y="0"/>
+      <use xlink:href="#jackhammer" y="2.295"/>
+      <use xlink:href="#jackhammer" y="4.59"/>
+      <use xlink:href="#jackhammer" y="6.885"/>
+      <use xlink:href="#jackhammer" y="9.18"/>
+      <use xlink:href="#jackhammer" y="11.475"/>
+    </g>
+    <path class="sweep" d="M202 133.933 C328 133.933 388 111 520 111" pathLength="1" stroke="#EED0FF" stroke-width="2.4" style="animation-delay:0.16s"/>
+  </g>
+  <g fill="none" stroke="#705074">
+    <defs><path id="other" pathLength="1" d="M202 152.778 C328 152.778 388 177 520 177"/></defs>
+    <use class="channel" xlink:href="#other" stroke-width="12.444" opacity=".14"/>
+    <g class="filaments" stroke-width="1.286">
+      <use xlink:href="#other" y="-5.185"/>
+      <use xlink:href="#other" y="-3.111"/>
+      <use xlink:href="#other" y="-1.037"/>
+      <use xlink:href="#other" y="1.037"/>
+      <use xlink:href="#other" y="3.111"/>
+      <use xlink:href="#other" y="5.185"/>
+    </g>
+    <path class="sweep" d="M202 152.778 C328 152.778 388 177 520 177" pathLength="1" stroke="#EED0FF" stroke-width="2.4" style="animation-delay:0.32s"/>
+  </g>
+
+  <text class="label" x="549" y="53">Correct</text>
+  <text class="value" x="808" y="57" text-anchor="end">164</text>
+  <text class="label" x="549" y="119">Jackhammer</text>
+  <text class="value" x="808" y="123" text-anchor="end">71</text>
+  <text class="label" x="549" y="185">Other errors</text>
+  <text class="value" x="808" y="189" text-anchor="end">35</text>
+</svg>
